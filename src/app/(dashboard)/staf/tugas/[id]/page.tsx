@@ -2,7 +2,7 @@
 
 import { useAuth } from '@/lib/auth-context';
 import { mockAssignments, mockLocations, mockScopes } from '@/lib/mock-data';
-import { ArrowLeft, Camera, Check, Clock, Info, MapPin } from 'lucide-react';
+import { ArrowLeft, Camera, Check, Clock, Info, MapPin, ClipboardList } from 'lucide-react';
 import Link from 'next/link';
 import { useParams, useRouter } from 'next/navigation';
 import { useEffect, useState } from 'react';

@@ -30,6 +30,7 @@ export type Scope = {
   name: string;
   locationId: string;
   frequency: string; // e.g. "2x/hari"
+  estimatedTime?: number;
   checklist: ChecklistItem[];
   isActive: boolean;
 };
@@ -115,6 +116,8 @@ export type Announcement = {
   content: string;
   targetRole?: Role | 'ALL';
   targetLocationId?: string;
+  priority?: 'LOW' | 'MEDIUM' | 'HIGH';
+  status?: 'DRAFT' | 'PUBLISHED';
   isActive: boolean;
   createdAt: string;
 };
@@ -123,4 +126,5 @@ export type Holiday = {
   id: string;
   date: string; // YYYY-MM-DD
   name: string;
+  isNational?: boolean;
 };

@@ -52,7 +52,7 @@ export default function AdminPengumuman() {
                     ann.priority === 'MEDIUM' ? 'bg-amber-50 border-amber-100 text-amber-600' :
                     'bg-blue-50 border-blue-100 text-blue-600'
                   }`}>
-                    {getPriorityIcon(ann.priority)}
+                    {getPriorityIcon(ann.priority || 'LOW')}
                   </div>
                   <div className="flex-1 min-w-0">
                     <h3 className="font-bold text-gray-900 text-base mb-1">{ann.title}</h3>
@@ -60,7 +60,7 @@ export default function AdminPengumuman() {
                       <span className="flex items-center gap-1.5 text-gray-500 font-medium">
                         <Calendar className="w-3.5 h-3.5 text-gray-400" /> {new Date(ann.createdAt).toLocaleDateString('id-ID', { year: 'numeric', month: 'long', day: 'numeric'})}
                       </span>
-                      {getTargetBadge(ann.targetRoles)}
+                      {getTargetBadge(ann.targetRole || 'ALL')}
                     </div>
                   </div>
                 </div>
